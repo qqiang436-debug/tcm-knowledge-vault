@@ -3,6 +3,7 @@
 中医方向的公开开源资源蒸馏库：知识文档 + 可复用技能文件（SKILL.md 形态）。
 
 ## 目录
+- `skills/huangdi-neijing/` — 黄帝内经素问八十一篇分段编引（公版王冰本，段段带出处）
 - `skills/jingfang-bianzheng/` — 经方辨证技能：六经辨证流程 + 伤寒论 312 条、本经 356 味、医方 345 首，全部带公版原著出处
 - `skills/tcm-classics-index/` — 古籍篇目定位
 - `skills/tcm-data-catalog/` — 数据集与模型选型（实测规模与许可）
